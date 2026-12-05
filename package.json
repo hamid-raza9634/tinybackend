@@ -1,0 +1,30 @@
+{
+  "name": "tingurlbackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamid-raza9634/tingurlbackend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hamid-raza9634/tingurlbackend/issues"
+  },
+  "homepage": "https://github.com/hamid-raza9634/tingurlbackend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "mongoose": "^9.11.4",
+    "nanoid": "^6.0.2",
+    "nodemon": "^3.1.14"
+  }
+}
