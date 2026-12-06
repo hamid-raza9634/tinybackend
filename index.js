@@ -4,9 +4,12 @@ import dotenv from 'dotenv';
 import cors from 'cors';
 import { ConnectMongoDb } from './utils/mongodb.js';
 import urlRoutes from './routes/urls.js';
+dotenv.config();
 const app = express();
-const port = 3000;
-app.use(cors());
+const port = process.env.PORT || 3000;
+app.use(cors({
+    origin: 'https://tinyyurll.netlify.app'
+}));
 app.use(express.json())
 
 ConnectMongoDb();
@@ -14,7 +17,7 @@ ConnectMongoDb();
 
 app.use('/', urlRoutes);
 
-app.listen(3000, ()=>{
+app.listen(port, ()=>{
     console.log(`server is running on port http://localhost:${port}`);
 })
 
